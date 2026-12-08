@@ -1,0 +1,5 @@
+name: Remember where a template was found
+module: src/leafload/loaders.py
+base: 0a029d8
+steps:
+  - run: python check.py path-cache

@@ -1,0 +1,5 @@
+name: Validate template names
+module: src/leafload/loaders.py
+base: 0a029d8
+steps:
+  - run: python check.py validate-names
